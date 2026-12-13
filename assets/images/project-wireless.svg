@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Wireless connectivity project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2a36"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="65%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#65B9FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#65B9FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <!-- Terrain / horizon -->
+  <path d="M0 560 L120 520 L260 545 L420 470 L560 500 L720 430 L860 465 L1020 410 L1200 440 V800 H0 Z" fill="#0b0d10" fill-opacity="0.55"/>
+  <path d="M0 620 L160 590 L320 610 L500 560 L680 585 L860 540 L1040 565 L1200 530 V800 H0 Z" fill="#0a0c0f" fill-opacity="0.85"/>
+  <!-- Radio waves -->
+  <g fill="none" stroke="#65B9FF" stroke-linecap="round">
+    <g transform="translate(720 260)">
+      <path d="M30 -20 A40 40 0 0 1 30 20" stroke-width="2" stroke-opacity="0.75"/>
+      <path d="M55 -38 A70 70 0 0 1 55 38" stroke-width="2" stroke-opacity="0.45"/>
+      <path d="M80 -56 A100 100 0 0 1 80 56" stroke-width="1.5" stroke-opacity="0.25"/>
+      <path d="M-30 -20 A40 40 0 0 0 -30 20" stroke-width="2" stroke-opacity="0.75"/>
+      <path d="M-55 -38 A70 70 0 0 0 -55 38" stroke-width="2" stroke-opacity="0.45"/>
+      <path d="M-80 -56 A100 100 0 0 0 -80 56" stroke-width="1.5" stroke-opacity="0.25"/>
+    </g>
+  </g>
+  <!-- Towers / link -->
+  <g stroke="#cfd5dd" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <!-- Left tower -->
+    <path d="M260 560 L300 340 L340 560 M274 500 L326 500 M284 440 L316 440 M292 390 L308 390 M300 340 L300 560"/>
+    <line x1="260" y1="560" x2="316" y2="440"/>
+    <line x1="340" y1="560" x2="284" y2="440"/>
+    <!-- Right tower -->
+    <path d="M860 540 L900 300 L940 540 M874 480 L926 480 M884 420 L916 420 M892 360 L908 360 M900 300 L900 540"/>
+    <line x1="860" y1="540" x2="916" y2="420"/>
+    <line x1="940" y1="540" x2="884" y2="420"/>
+  </g>
+  <!-- Dish/antenna -->
+  <g fill="#d7dbe2" fill-opacity="0.9">
+    <path d="M292 335 h16 v18 h-16 z" />
+    <path d="M318 332 l24 -10 l0 36 l-24 -10 z" fill="#65B9FF" fill-opacity="0.8"/>
+    <path d="M892 296 h16 v18 h-16 z" />
+    <path d="M882 293 l-24 -10 l0 36 l24 -10 z" fill="#65B9FF" fill-opacity="0.8"/>
+  </g>
+  <!-- Link beam -->
+  <g>
+    <path d="M342 343 C 480 300, 680 280, 858 302" fill="none" stroke="#65B9FF" stroke-width="2.5" stroke-opacity="0.85"/>
+    <path d="M342 343 C 480 300, 680 280, 858 302" fill="none" stroke="#9ad2ff" stroke-width="8" stroke-opacity="0.10"/>
+    <circle cx="342" cy="343" r="5" fill="#65B9FF"/>
+    <circle cx="858" cy="302" r="5" fill="#65B9FF"/>
+  </g>
+  <!-- Building / site blocks -->
+  <g fill="#1a1f26" stroke="#fff" stroke-opacity="0.1">
+    <rect x="170" y="560" width="180" height="110" rx="2"/>
+    <rect x="830" y="540" width="150" height="130" rx="2"/>
+    <rect x="560" y="585" width="120" height="85" rx="2"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <text x="70" y="92" font-size="13" fill-opacity="0.55" letter-spacing="5">CASE 01 / FIELD DEPLOYMENT</text>
+    <text x="70" y="142" font-size="44" font-weight="700" letter-spacing="2" fill-opacity="0.95">WIRELESS CONNECTIVITY</text>
+    <text x="70" y="176" font-size="16" fill="#65B9FF" letter-spacing="3">POINT-TO-POINT RADIO LINKS</text>
+    <g fill-opacity="0.62" font-size="13" letter-spacing="1">
+      <text x="70" y="690">SURVEY</text>
+      <text x="160" y="690">•</text>
+      <text x="185" y="690">ALIGNMENT</text>
+      <text x="295" y="690">•</text>
+      <text x="320" y="690">CONFIGURATION</text>
+      <text x="470" y="690">•</text>
+      <text x="495" y="690">TROUBLESHOOTING</text>
+    </g>
+  </g>
+  <!-- Corner marks -->
+  <g stroke="#fff" stroke-opacity="0.35" fill="none">
+    <path d="M36 70V36h34M1164 70V36h-34M36 730v34h34M1164 730v34h-34"/>
+  </g>
+</svg>

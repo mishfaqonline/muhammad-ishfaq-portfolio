@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-label="Editorial illustration representing the BIOZAZ healthcare technology website and digital search visibility">
+  <defs>
+    <linearGradient id="bzbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2530"/>
+      <stop offset="55%" stop-color="#12171d"/>
+      <stop offset="100%" stop-color="#0b0d10"/>
+    </linearGradient>
+    <radialGradient id="bzglow" cx="68%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#65B9FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#65B9FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bzglow2" cx="22%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#65B9FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#65B9FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bzgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.035"/>
+    </pattern>
+    <linearGradient id="bzpanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2028"/>
+      <stop offset="100%" stop-color="#12151a"/>
+    </linearGradient>
+    <linearGradient id="bzline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#65B9FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#65B9FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#65B9FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="800" fill="url(#bzbg)"/>
+  <rect width="1600" height="800" fill="url(#bzgrid)"/>
+  <rect width="1600" height="800" fill="url(#bzglow)"/>
+  <rect width="1600" height="800" fill="url(#bzglow2)"/>
+
+  <!-- Header -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="80" y="92" font-size="13" fill="#fff" fill-opacity="0.55" letter-spacing="5">CASE 04 / DIGITAL PROJECT</text>
+    <text x="78" y="176" font-size="68" font-weight="700" fill="#F5F7FA" letter-spacing="6">BIOZAZ</text>
+    <text x="80" y="212" font-size="15" fill="#65B9FF" letter-spacing="4">HEALTHCARE TECHNOLOGY &#8226; WEBSITE &#8226; SEO</text>
+  </g>
+
+  <!-- Browser / website panel (abstract, not a screenshot) -->
+  <g transform="translate(80 282)">
+    <rect width="900" height="380" rx="10" fill="url(#bzpanel)" stroke="#fff" stroke-opacity="0.14"/>
+    <rect width="900" height="42" rx="10" fill="#181c22"/>
+    <rect y="32" width="900" height="10" fill="#181c22"/>
+    <line x1="0" y1="42" x2="900" y2="42" stroke="#fff" stroke-opacity="0.08"/>
+    <g fill="#fff" fill-opacity="0.22">
+      <circle cx="24" cy="21" r="5"/>
+      <circle cx="42" cy="21" r="5"/>
+      <circle cx="60" cy="21" r="5"/>
+    </g>
+    <rect x="100" y="12" width="220" height="18" rx="9" fill="#0e1115" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="114" y="25" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#fff" fill-opacity="0.5" letter-spacing="1">biozaz.com</text>
+    <circle cx="866" cy="21" r="4" fill="#65B9FF"/>
+
+    <!-- Website hero copy -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="40" y="96" font-size="11" fill="#65B9FF" letter-spacing="3">MEDICAL EQUIPMENT &amp; HEALTHCARE IT</text>
+      <text x="40" y="140" font-size="30" font-weight="700" fill="#F2F5F8">Imaging technology</text>
+      <text x="40" y="174" font-size="30" font-weight="700" fill="#F2F5F8">for clinical teams.</text>
+      <text x="40" y="206" font-size="12" fill="#fff" fill-opacity="0.5">Ultrasound systems, PACS &amp; DICOM workflows,</text>
+      <text x="40" y="224" font-size="12" fill="#fff" fill-opacity="0.5">and diagnostic imaging support.</text>
+    </g>
+
+    <!-- Abstract ultrasound / imaging screen -->
+    <g transform="translate(548 78)">
+      <rect width="312" height="228" rx="6" fill="#0c0f13" stroke="#fff" stroke-opacity="0.1"/>
+      <rect x="0" y="0" width="312" height="26" rx="6" fill="#151a20"/>
+      <text x="14" y="17" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.45" letter-spacing="2">IMAGING VIEW / ILLUSTRATIVE</text>
+      <g fill="none" stroke="#65B9FF">
+        <path d="M156 170a60 60 0 0 1 0-120" stroke-opacity="0.14"/>
+        <path d="M156 186a84 84 0 0 1 0-152" stroke-opacity="0.10"/>
+        <path d="M156 154a44 44 0 0 1 0-88" stroke-opacity="0.2"/>
+        <path d="M156 138a28 28 0 0 1 0-56" stroke-opacity="0.3"/>
+      </g>
+      <path d="M20 130h48l10-26 12 52 12-38 8 12h50l10-20 10 34 8-14h82" fill="none" stroke="#65B9FF" stroke-opacity="0.85" stroke-width="1.6"/>
+      <g fill="#65B9FF">
+        <circle cx="156" cy="110" r="3"/>
+      </g>
+      <line x1="20" y1="176" x2="292" y2="176" stroke="#fff" stroke-opacity="0.08"/>
+      <text x="20" y="198" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.35" letter-spacing="1">PACS / DICOM VIEWER</text>
+      <text x="20" y="212" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.35" letter-spacing="1">ZERO-FOOTPRINT WEB ACCESS</text>
+    </g>
+
+    <!-- Product chips -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#DDE3EA" letter-spacing="1">
+      <g>
+        <rect x="40" y="304" width="132" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="56" y="326">ULTRASOUND</text>
+      </g>
+      <g>
+        <rect x="184" y="304" width="132" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="200" y="326">PACS / DICOM</text>
+      </g>
+      <g>
+        <rect x="328" y="304" width="160" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="344" y="326">DIAGNOSTIC IMAGING</text>
+      </g>
+      <g>
+        <rect x="500" y="304" width="110" height="36" rx="3" fill="#65B9FF" fill-opacity="0.1" stroke="#65B9FF" stroke-opacity="0.35"/>
+        <text x="516" y="326" fill="#65B9FF">HEALTHCARE IT</text>
+      </g>
+    </g>
+
+    <!-- Medical cross -->
+    <g transform="translate(760 92)" fill="none" stroke="#65B9FF" stroke-opacity="0.5">
+      <rect width="52" height="52" rx="10" stroke-opacity="0.22"/>
+      <path d="M26 14v24M14 26h24" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Search visibility panel -->
+  <g transform="translate(1020 282)">
+    <rect width="500" height="380" rx="10" fill="url(#bzpanel)" stroke="#fff" stroke-opacity="0.14"/>
+    <text x="30" y="44" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#fff" fill-opacity="0.55" letter-spacing="3">SEARCH VISIBILITY</text>
+    <text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#65B9FF" letter-spacing="2">TECHNICAL SEO &#8226; STRUCTURED DATA</text>
+
+    <!-- Node map -->
+    <g stroke="#65B9FF" stroke-opacity="0.3" fill="none">
+      <path d="M250 196 L130 120"/>
+      <path d="M250 196 L370 120"/>
+      <path d="M250 196 L120 286"/>
+      <path d="M250 196 L380 286"/>
+      <path d="M250 196 L250 316"/>
+    </g>
+    <g>
+      <circle cx="250" cy="196" r="46" fill="#0e1319" stroke="#65B9FF" stroke-opacity="0.5"/>
+      <g stroke="#65B9FF" stroke-width="2" fill="none">
+        <circle cx="242" cy="188" r="14"/>
+        <path d="m252 198 14 14"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#fff" fill-opacity="0.6" letter-spacing="1" text-anchor="middle">
+      <g>
+        <rect x="62" y="96" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="130" y="117">TECHNICAL SEO</text>
+      </g>
+      <g>
+        <rect x="302" y="96" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="370" y="117">SCHEMA MARKUP</text>
+      </g>
+      <g>
+        <rect x="52" y="262" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="120" y="283">PERFORMANCE</text>
+      </g>
+      <g>
+        <rect x="312" y="262" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="380" y="283">AIEO</text>
+      </g>
+      <g>
+        <rect x="182" y="298" width="136" height="34" rx="3" fill="#65B9FF" fill-opacity="0.08" stroke="#65B9FF" stroke-opacity="0.3"/>
+        <text x="250" y="319" fill="#65B9FF">SEARCH CONSOLE</text>
+      </g>
+    </g>
+
+    <line x1="30" y1="352" x2="470" y2="352" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="30" y="368" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.3" letter-spacing="1">ILLUSTRATIVE PROJECT VISUAL &#8212; NO RANKING DATA SHOWN</text>
+  </g>
+
+  <!-- Bottom capability labels -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#fff" fill-opacity="0.6" letter-spacing="1">
+    <text x="80" y="726">WEBSITE DEVELOPMENT</text>
+    <text x="286" y="726">&#8226;</text>
+    <text x="312" y="726">MAINTENANCE</text>
+    <text x="438" y="726">&#8226;</text>
+    <text x="464" y="726">TECHNICAL SEO</text>
+    <text x="594" y="726">&#8226;</text>
+    <text x="620" y="726">STRUCTURED DATA</text>
+    <text x="772" y="726">&#8226;</text>
+    <text x="798" y="726">PERFORMANCE</text>
+    <text x="914" y="726">&#8226;</text>
+    <text x="940" y="726">SECURITY</text>
+  </g>
+
+  <!-- Frame corners -->
+  <g stroke="#fff" stroke-opacity="0.3" fill="none">
+    <path d="M40 74V40h34M1560 74V40h-34M40 726v34h34M1560 726v34h-34"/>
+  </g>
+</svg>

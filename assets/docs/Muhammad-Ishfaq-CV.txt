@@ -1,0 +1,7 @@
+Muhammad Ishfaq - CV Placeholder
+
+Replace this file with your real CV PDF:
+- Preferred filename: Muhammad-Ishfaq-CV.pdf
+- Then update the download link in index.html (href="assets/docs/Muhammad-Ishfaq-CV.pdf").
+
+Contact details and employment dates should be confirmed before publishing.

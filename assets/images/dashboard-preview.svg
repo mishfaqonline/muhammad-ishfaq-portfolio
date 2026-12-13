@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Network dashboard preview">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171A1F"/>
+      <stop offset="100%" stop-color="#0E1013"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#23272D"/>
+      <stop offset="100%" stop-color="#181B20"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#dbg)"/>
+  <g stroke="#fff" stroke-opacity="0.06">
+    <path d="M0 75h1200M0 150h1200M0 225h1200M0 300h1200M0 375h1200M0 450h1200M0 525h1200M0 600h1200M0 675h1200"/>
+    <path d="M75 0v750M150 0v750M225 0v750M300 0v750M375 0v750M450 0v750M525 0v750M600 0v750M675 0v750M750 0v750M825 0v750M900 0v750M975 0v750M1050 0v750M1125 0v750"/>
+  </g>
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1200" height="54" fill="#1C1F24"/>
+  <rect x="0" y="54" width="1200" height="1" fill="#fff" fill-opacity="0.08"/>
+  <g fill="#fff" font-family="Arial, Helvetica, sans-serif">
+    <circle cx="28" cy="27" r="5" fill="#65B9FF"/>
+    <text x="46" y="32" font-size="14" fill-opacity="0.85" font-weight="700" letter-spacing="2">NETWORK OPERATIONS VIEW</text>
+    <text x="980" y="32" font-size="11" fill-opacity="0.45" letter-spacing="2">LIVE TOPOLOGY</text>
+  </g>
+  <g fill="#65B9FF">
+    <circle cx="1148" cy="27" r="4"/><circle cx="1166" cy="27" r="4" fill-opacity="0.35"/><circle cx="1184" cy="27" r="4" fill-opacity="0.35"/>
+  </g>
+  <!-- Left panel: topology -->
+  <g transform="translate(28 82)">
+    <rect width="760" height="470" rx="10" fill="url(#panel)" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#fff" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">SITE CONNECTIVITY MAP</text>
+    <text x="620" y="34" fill="#65B9FF" fill-opacity="0.9" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">12 NODES</text>
+    <!-- Links -->
+    <g stroke="#65B9FF" stroke-width="1.5" fill="none" filter="url(#softGlow)">
+      <path d="M380 235 L180 140" stroke-opacity="0.55"/>
+      <path d="M380 235 L170 300" stroke-opacity="0.55"/>
+      <path d="M380 235 L320 400" stroke-opacity="0.55"/>
+      <path d="M380 235 L560 390" stroke-opacity="0.55"/>
+      <path d="M380 235 L610 170" stroke-opacity="0.7"/>
+      <path d="M380 235 L380 110" stroke-opacity="0.55"/>
+      <path d="M610 170 L700 110" stroke-opacity="0.4"/>
+      <path d="M610 170 L700 280" stroke-opacity="0.4"/>
+      <path d="M180 140 L120 90" stroke-opacity="0.3"/>
+      <path d="M170 300 L100 380" stroke-opacity="0.3"/>
+      <path d="M560 390 L640 430" stroke-opacity="0.3"/>
+    </g>
+    <!-- Nodes -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <!-- Core -->
+      <circle cx="380" cy="235" r="28" fill="#111417" stroke="#65B9FF" stroke-width="2"/>
+      <circle cx="380" cy="235" r="6" fill="#65B9FF"/>
+      <text x="380" y="285" text-anchor="middle" fill="#fff" fill-opacity="0.75" font-size="11" letter-spacing="1">CORE ROUTER</text>
+      <!-- Branches -->
+      <g fill="#15181C" stroke="#8FD0FF" stroke-width="1.5">
+        <circle cx="180" cy="140" r="18"/><circle cx="170" cy="300" r="18"/><circle cx="320" cy="400" r="18"/>
+        <circle cx="560" cy="390" r="18"/><circle cx="610" cy="170" r="20"/><circle cx="380" cy="110" r="18"/>
+      </g>
+      <g fill="#65B9FF">
+        <circle cx="180" cy="140" r="4"/><circle cx="170" cy="300" r="4"/><circle cx="320" cy="400" r="4"/>
+        <circle cx="560" cy="390" r="4"/><circle cx="610" cy="170" r="5"/><circle cx="380" cy="110" r="4"/>
+      </g>
+      <g fill="#fff" fill-opacity="0.58" font-size="10" letter-spacing="1">
+        <text x="180" y="176" text-anchor="middle">PTP LINK A</text>
+        <text x="170" y="336" text-anchor="middle">CCTV SITE</text>
+        <text x="320" y="436" text-anchor="middle">AP CLUSTER</text>
+        <text x="560" y="426" text-anchor="middle">NVR / CONTROL</text>
+        <text x="610" y="208" text-anchor="middle">DISTRIBUTION</text>
+        <text x="380" y="92" text-anchor="middle">UPLINK</text>
+      </g>
+      <!-- small endpoints -->
+      <g fill="#1A1E23" stroke="#fff" stroke-opacity="0.25">
+        <circle cx="120" cy="90" r="10"/><circle cx="100" cy="380" r="10"/><circle cx="700" cy="110" r="10"/><circle cx="700" cy="280" r="10"/><circle cx="640" cy="430" r="10"/>
+      </g>
+      <g fill="#7fd0a8">
+        <circle cx="120" cy="90" r="2.5"/><circle cx="100" cy="380" r="2.5"/><circle cx="700" cy="110" r="2.5"/><circle cx="700" cy="280" r="2.5"/><circle cx="640" cy="430" r="2.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right panel: stats -->
+  <g transform="translate(812 82)">
+    <rect width="360" height="225" rx="10" fill="url(#panel)" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#fff" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">LINK HEALTH</text>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="24" y="74" fill="#fff" fill-opacity="0.5" font-size="11" letter-spacing="1">WIRELESS UPTIME</text>
+      <text x="292" y="74" fill="#7fd0a8" font-size="12" font-weight="700">99.2%</text>
+      <rect x="24" y="86" width="312" height="6" rx="3" fill="#fff" fill-opacity="0.08"/>
+      <rect x="24" y="86" width="286" height="6" rx="3" fill="#65B9FF"/>
+      <text x="24" y="126" fill="#fff" fill-opacity="0.5" font-size="11" letter-spacing="1">SIGNAL QUALITY</text>
+      <text x="300" y="126" fill="#65B9FF" font-size="12" font-weight="700">GOOD</text>
+      <rect x="24" y="138" width="312" height="6" rx="3" fill="#fff" fill-opacity="0.08"/>
+      <rect x="24" y="138" width="248" height="6" rx="3" fill="#8FD0FF"/>
+      <text x="24" y="178" fill="#fff" fill-opacity="0.5" font-size="11" letter-spacing="1">ACTIVE SITES</text>
+      <text x="308" y="178" fill="#fff" fill-opacity="0.9" font-size="12" font-weight="700">08</text>
+      <rect x="24" y="190" width="312" height="6" rx="3" fill="#fff" fill-opacity="0.08"/>
+      <rect x="24" y="190" width="208" height="6" rx="3" fill="#65B9FF" fill-opacity="0.7"/>
+    </g>
+  </g>
+
+  <g transform="translate(812 327)">
+    <rect width="360" height="225" rx="10" fill="url(#panel)" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#fff" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">DEPLOYMENT TASKS</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="11">
+      <g transform="translate(24 62)">
+        <circle cx="7" cy="0" r="6" fill="none" stroke="#7fd0a8"/><path d="M4 0l2 2 4-5" fill="none" stroke="#7fd0a8"/><text x="24" y="4" fill="#fff" fill-opacity="0.72">Site survey &amp; feasibility</text>
+      </g>
+      <g transform="translate(24 96)">
+        <circle cx="7" cy="0" r="6" fill="none" stroke="#7fd0a8"/><path d="M4 0l2 2 4-5" fill="none" stroke="#7fd0a8"/><text x="24" y="4" fill="#fff" fill-opacity="0.72">Radio link alignment</text>
+      </g>
+      <g transform="translate(24 130)">
+        <circle cx="7" cy="0" r="6" fill="none" stroke="#65B9FF"/><circle cx="7" cy="0" r="2" fill="#65B9FF"/><text x="24" y="4" fill="#fff" fill-opacity="0.72">AP configuration &amp; testing</text>
+      </g>
+      <g transform="translate(24 164)">
+        <circle cx="7" cy="0" r="6" fill="none" stroke="#fff" stroke-opacity="0.25"/><text x="24" y="4" fill="#fff" fill-opacity="0.45">Documentation handover</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom strip -->
+  <g transform="translate(28 578)">
+    <rect width="1144" height="140" rx="10" fill="url(#panel)" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="24" y="34" fill="#fff" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">INFRASTRUCTURE SNAPSHOT</text>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(24 58)">
+        <rect width="250" height="58" rx="6" fill="#111317" stroke="#fff" stroke-opacity="0.06"/>
+        <text x="18" y="24" fill="#65B9FF" font-size="10" letter-spacing="2">WIRELESS</text>
+        <text x="18" y="44" fill="#fff" fill-opacity="0.78" font-size="13">Point-to-Point / Access Points</text>
+      </g>
+      <g transform="translate(294 58)">
+        <rect width="250" height="58" rx="6" fill="#111317" stroke="#fff" stroke-opacity="0.06"/>
+        <text x="18" y="24" fill="#65B9FF" font-size="10" letter-spacing="2">SURVEILLANCE</text>
+        <text x="18" y="44" fill="#fff" fill-opacity="0.78" font-size="13">IP CCTV / NVR Networks</text>
+      </g>
+      <g transform="translate(564 58)">
+        <rect width="250" height="58" rx="6" fill="#111317" stroke="#fff" stroke-opacity="0.06"/>
+        <text x="18" y="24" fill="#65B9FF" font-size="10" letter-spacing="2">ENTERPRISE</text>
+        <text x="18" y="44" fill="#fff" fill-opacity="0.78" font-size="13">Wi-Fi Surveys / Switching</text>
+      </g>
+      <g transform="translate(834 58)">
+        <rect width="286" height="58" rx="6" fill="#111317" stroke="#fff" stroke-opacity="0.06"/>
+        <text x="18" y="24" fill="#65B9FF" font-size="10" letter-spacing="2">FIELD WORK</text>
+        <text x="18" y="44" fill="#fff" fill-opacity="0.78" font-size="13">Installation / Troubleshooting</text>
+      </g>
+    </g>
+  </g>
+</svg>
