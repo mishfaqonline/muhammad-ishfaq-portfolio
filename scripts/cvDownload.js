@@ -59,7 +59,7 @@
     const doc = new jsPDF({ unit: 'pt', format: 'a4' });
     const pageW = doc.internal.pageSize.getWidth();
     const pageH = doc.internal.pageSize.getHeight();
-    const margin = 42;
+    const margin = 36;
     const contentW = pageW - margin * 2;
     let y = margin;
 
@@ -95,17 +95,17 @@
     }
 
     function sectionTitle(title) {
-      ensureSpace(28);
-      y += 6;
+      ensureSpace(24);
+      y += 4;
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(10.5);
+      doc.setFontSize(10);
       setColor(colors.accent);
       doc.text(title.toUpperCase(), margin, y);
-      y += 6;
+      y += 5;
       setDraw(colors.line);
       doc.setLineWidth(0.8);
       doc.line(margin, y, pageW - margin, y);
-      y += 14;
+      y += 11;
     }
 
     function bullet(text, indent) {
@@ -114,23 +114,23 @@
       const textX = x + 10;
       const maxW = pageW - margin - textX;
       doc.setFont('helvetica', 'normal');
-      doc.setFontSize(9.6);
+      doc.setFontSize(9.1);
       setColor(colors.ink);
       const lines = doc.splitTextToSize(text, maxW);
-      ensureSpace(lines.length * 13 + 2);
+      ensureSpace(lines.length * 11.5 + 1);
       doc.text('\u2022', bulletX, y);
       lines.forEach((line, i) => {
-        if (i > 0) { ensureSpace(13); }
+        if (i > 0) { ensureSpace(11.5); }
         doc.text(line, textX, y);
-        y += 13;
+        y += 11.5;
       });
-      y += 1;
+      y += 0;
     }
 
     function roleBlock(role, org, meta, bullets) {
-      ensureSpace(40);
+      ensureSpace(34);
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(10.5);
+      doc.setFontSize(10);
       setColor(colors.ink);
       doc.text(role, margin, y);
       doc.setFont('helvetica', 'normal');
@@ -140,9 +140,9 @@
       const right = `${org}${metaText}`;
       const rightW = doc.getTextWidth(right);
       doc.text(right, pageW - margin - rightW, y);
-      y += 15;
+      y += 13;
       (bullets || []).forEach((b) => bullet(b));
-      y += 4;
+      y += 2;
     }
 
     // Header
@@ -150,13 +150,13 @@
     doc.setFontSize(24);
     setColor(colors.ink);
     doc.text('MUHAMMAD ISHFAQ', margin, y);
-    y += 22;
+    y += 20;
 
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(10.5);
     setColor(colors.accent);
     doc.text('IT & Network Engineer | Web Developer | Technical SEO | Business Automation', margin, y);
-    y += 16;
+    y += 14;
 
     doc.setFontSize(9.2);
     setColor(colors.muted);
@@ -164,21 +164,21 @@
       ? (window.location.origin + (window.location.pathname && window.location.pathname !== '/' ? window.location.pathname.replace(/\/[^\/]*$/, '/') : '/'))
       : 'Portfolio URL';
     const contactLine = 'Peshawar, Khyber Pakhtunkhwa, Pakistan  |  m.ishfaq.online@gmail.com  |  +92-313-9158333 (WhatsApp)';
-    addWrapped(contactLine, margin, contentW, 12, 9.2, 'normal', colors.muted);
+    addWrapped(contactLine, margin, contentW, 11, 8.8, 'normal', colors.muted);
     y += 2;
     const linksLine = 'Portfolio: ' + siteUrl + '  |  Biozaz: https://www.biozaz.com';
-    addWrapped(linksLine, margin, contentW, 12, 9.2, 'normal', colors.muted);
+    addWrapped(linksLine, margin, contentW, 11, 8.8, 'normal', colors.muted);
     y += 4;
     setDraw(colors.line);
     doc.setLineWidth(1);
     doc.line(margin, y, pageW - margin, y);
-    y += 10;
+    y += 8;
 
     // Summary
     sectionTitle('Professional Summary');
     addWrapped(
-      'IT and Network Engineer based in Peshawar, Pakistan, with hands-on experience in wireless networking, radio link deployment, CCTV surveillance, enterprise Wi-Fi, structured cabling, equipment configuration, and IT infrastructure troubleshooting. Also experienced in website development, technical SEO, and ongoing website maintenance. Developed and delivered the Biozaz website (biozaz.com) and continues to improve its performance, search visibility, and technical foundations. Currently developing practical business automation workflows using n8n, AI-assisted operations, and CRM integrations.',
-      margin, contentW, 13, 9.8, 'normal', colors.ink
+      'IT and Network Engineer based in Peshawar, Pakistan, with hands-on experience in wireless networking, radio link deployment, CCTV surveillance, enterprise Wi-Fi, structured cabling, equipment configuration, and IT infrastructure troubleshooting. Experienced in website development, technical SEO, and ongoing maintenance. Developed and delivered the Biozaz website (biozaz.com) and continues to improve its performance, search visibility, and technical foundations. Currently developing practical business automation workflows using n8n, AI-assisted operations, and CRM integrations.',
+      margin, contentW, 11.8, 9.2, 'normal', colors.ink
     );
 
     // Skills
@@ -191,9 +191,9 @@
       ['Tools & Practices', 'Documentation, Preventive Maintenance, Site Coordination, Client Communication, Troubleshooting & Diagnostics']
     ];
     skillGroups.forEach(([label, value]) => {
-      ensureSpace(28);
+      ensureSpace(22);
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(9.6);
+      doc.setFontSize(9.1);
       setColor(colors.ink);
       doc.text(label + ': ', margin, y);
       const labelW = doc.getTextWidth(label + ': ');
@@ -201,11 +201,11 @@
       setColor(colors.ink);
       const lines = doc.splitTextToSize(value, contentW - labelW);
       lines.forEach((line, i) => {
-        if (i > 0) ensureSpace(13);
+        if (i > 0) ensureSpace(11.5);
         doc.text(line, margin + (i === 0 ? labelW : 0), y);
-        y += 13;
+        y += 11.5;
       });
-      y += 2;
+      y += 1;
     });
 
     // Experience
@@ -256,15 +256,15 @@
     bullet('Ongoing self-directed learning in web development, technical SEO, and business automation (n8n/AI workflows).');
 
     // Footer note
-    ensureSpace(30);
-    y += 6;
+    ensureSpace(20);
+    y += 4;
     setDraw(colors.line);
     doc.line(margin, y, pageW - margin, y);
-    y += 12;
+    y += 10;
     doc.setFont('helvetica', 'italic');
     doc.setFontSize(8.5);
     setColor(colors.muted);
-    addWrapped('References, full employment dates, and supporting documents available upon request.', margin, contentW, 11, 8.5, 'italic', colors.muted);
+    addWrapped('References, full employment dates, and supporting documents available upon request.', margin, contentW, 10, 8.2, 'italic', colors.muted);
 
     // Page numbers
     const pageCount = doc.internal.getNumberOfPages();
@@ -299,3 +299,7 @@
     syncLiveUrl();
   }
 })();
+
+
+
+
