@@ -41,7 +41,7 @@ export function initProjectShowcase({ onRequestExitToHero } = {}) {
     slide.setAttribute('aria-label', `Project ${p.index}: ${p.titleLines.join(' ')}`);
     slide.innerHTML = `
       <div class="project-slide-media">
-        <img src="${p.image}" alt="${escapeHtml(p.imageAlt)}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async" width="1200" height="800">
+        <img src="${p.image}" alt="${escapeHtml(p.imageAlt)}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async" width="1600" height="800"${p.image.includes('screenshot') ? ' class="project-screenshot"' : ''}>
         <div class="project-slide-overlay" aria-hidden="true"></div>
         <div class="project-slide-caption">
           <p class="project-slide-caption-label">CASE ${p.index}</p>

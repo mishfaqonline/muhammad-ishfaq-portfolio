@@ -72,8 +72,8 @@ export const PROJECTS = [
       'Optimize performance, security, and AI search visibility.'
     ],
     tags: ['Next.js', 'React', 'JavaScript', 'Tailwind CSS', 'Supabase', 'Vercel', 'Git & GitHub', 'Google Search Console'],
-    image: 'assets/images/project-biozaz.svg',
-    imageAlt: 'Editorial illustration representing the BIOZAZ healthcare technology website and digital search visibility.',
+    image: 'assets/images/screenshot-biozaz.webp',
+    imageAlt: 'Real screenshot of the Biozaz medical equipment and healthcare IT website homepage.',
     caption: 'Delivered, maintained, and optimized for Biozaz Pvt. Ltd.'
   },
   {
@@ -91,8 +91,8 @@ export const PROJECTS = [
       'Organized local content for Peshawar search visibility.'
     ],
     tags: ['Website Development', 'Responsive Design', 'Appointment Booking', 'Price Lists', 'WhatsApp Integration', 'Local SEO', 'Vercel'],
-    image: 'assets/images/project-mh-aesthetics.svg',
-    imageAlt: 'Editorial illustration representing the MH Aesthetics and Haya Beauty Parlour website with online booking and published price lists.',
+    image: 'assets/images/screenshot-mh-aesthetics.webp',
+    imageAlt: 'Real screenshot of the M. Hassan Aesthetics and Haya Beauty Parlour website homepage.',
     caption: 'Delivered for M. Hassan Aesthetics & Haya Beauty Parlour, Peshawar.'
   }
 ];

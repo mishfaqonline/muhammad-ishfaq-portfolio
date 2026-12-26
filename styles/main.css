@@ -3698,3 +3698,16 @@ a.contact-list-value:hover {
   letter-spacing: 0.06em;
   color: rgba(235, 238, 242, 0.9);
 }
+
+/* Real project screenshots: keep the site UI legible inside the dark editorial frames */
+.biozaz-media img.project-screenshot,
+.case-study-media-inner img.project-screenshot,
+.project-slide-media img.project-screenshot {
+  object-fit: cover;
+  object-position: top center;
+  filter: saturate(0.92) brightness(0.9) contrast(1.02);
+}
+.biozaz-feature:hover .biozaz-media img.project-screenshot,
+.case-study:hover .case-study-media-inner img.project-screenshot {
+  filter: saturate(1) brightness(1) contrast(1);
+}
