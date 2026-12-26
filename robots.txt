@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace with the final confirmed domain before production launch.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://mionline.netlify.app/sitemap.xml

@@ -1,0 +1,24 @@
+# Muhammad Ishfaq
+
+> IT and Network Engineer based in Peshawar, Khyber Pakhtunkhwa, Pakistan, working across IT infrastructure, website development, technical SEO, and business automation.
+
+## About
+Muhammad Ishfaq is an IT and Network Engineer at Real Solutions Pvt. Ltd. His field work covers technical surveys, feasibility assessments, point-to-point wireless links, access point deployments, IP CCTV and NVR installations, enterprise Wi-Fi, structured cabling, equipment configuration, and IT infrastructure troubleshooting. He also works on website development, technical SEO, and business automation.
+
+## Skills
+- Wireless networking, radio links, Ubiquiti, Cambium, Mimosa, Infinet, LigoWave, TP-Link Omada
+- IP CCTV, NVR, structured cabling (Cat6/Cat6A), fiber optics, routers and switches
+- Website development, responsive design, technical SEO, on-page SEO, structured data, Google Search Console
+- Business automation: n8n, AI-assisted workflows, WhatsApp automation, CRM integrations (learning and development area)
+- Training: CCNA Routing & Switching, CCNA Security (technical training/coursework, not professional certifications)
+
+## Projects
+- Biozaz Pvt. Ltd. website (https://www.biozaz.com/) — developed and delivered; ongoing maintenance, frontend improvements, technical SEO, structured data, performance and security improvements.
+- MH Aesthetics & Haya Beauty Parlour website (https://mh-aesthetics.vercel.app/) — recently delivered for an aesthetic clinic and beauty parlour on Dalazak Road, Peshawar, with online appointment requests, published price lists, WhatsApp booking, and local SEO.
+- Field infrastructure work: wireless/radio link deployments, Utility Stores Corporation (USC) CCTV project environment (Peshawar zone, 2021–2022, team contribution), and NTC Omada Wi-Fi survey at CPO Peshawar.
+
+## Contact
+- Website: https://mionline.netlify.app/
+- Email: m.ishfaq.online@gmail.com
+- WhatsApp / Phone: +92 313 9158333 — https://wa.me/923139158333
+- Location: Peshawar, Khyber Pakhtunkhwa, Pakistan
