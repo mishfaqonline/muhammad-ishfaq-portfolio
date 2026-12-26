@@ -232,6 +232,14 @@
       ]
     );
     roleBlock(
+      'Web Developer (Delivered Project)',
+      'MH Aesthetics & Haya Beauty Parlour',
+      'Peshawar / mh-aesthetics.vercel.app',
+      [
+        'Delivered a responsive clinic/parlour website with online appointment requests, published price catalogues, WhatsApp booking, and local SEO.'
+      ]
+    );
+    roleBlock(
       'Field IT / Network Projects',
       'Selected Project Work',
       'Peshawar & surrounding areas',

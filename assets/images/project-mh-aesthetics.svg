@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-label="Editorial illustration representing the MH Aesthetics and Haya Beauty Parlour website with online booking and published price lists">
+  <defs>
+    <linearGradient id="mhbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#251d21"/>
+      <stop offset="55%" stop-color="#171316"/>
+      <stop offset="100%" stop-color="#0d0b0c"/>
+    </linearGradient>
+    <radialGradient id="mhglow" cx="70%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#D9A87C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D9A87C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mhglow2" cx="20%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#C07B8E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C07B8E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mhgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.032"/>
+    </pattern>
+    <linearGradient id="mhpanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221d20"/>
+      <stop offset="100%" stop-color="#141113"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="800" fill="url(#mhbg)"/>
+  <rect width="1600" height="800" fill="url(#mhgrid)"/>
+  <rect width="1600" height="800" fill="url(#mhglow)"/>
+  <rect width="1600" height="800" fill="url(#mhglow2)"/>
+
+  <!-- Header -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="80" y="92" font-size="13" fill="#fff" fill-opacity="0.55" letter-spacing="5">CASE 05 / DIGITAL PROJECT</text>
+    <text x="78" y="176" font-size="62" font-weight="700" fill="#F7F2EE" letter-spacing="5">MH AESTHETICS</text>
+    <text x="80" y="212" font-size="15" fill="#D9A87C" letter-spacing="4">AESTHETIC CLINIC &amp; BEAUTY PARLOUR &#8226; WEBSITE &#8226; BOOKING</text>
+  </g>
+
+  <!-- Browser / website panel (abstract, not a screenshot) -->
+  <g transform="translate(80 282)">
+    <rect width="900" height="380" rx="10" fill="url(#mhpanel)" stroke="#fff" stroke-opacity="0.14"/>
+    <rect width="900" height="42" rx="10" fill="#1d181b"/>
+    <rect y="32" width="900" height="10" fill="#1d181b"/>
+    <line x1="0" y1="42" x2="900" y2="42" stroke="#fff" stroke-opacity="0.08"/>
+    <g fill="#fff" fill-opacity="0.22">
+      <circle cx="24" cy="21" r="5"/>
+      <circle cx="42" cy="21" r="5"/>
+      <circle cx="60" cy="21" r="5"/>
+    </g>
+    <rect x="100" y="12" width="290" height="18" rx="9" fill="#100d0f" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="114" y="25" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#fff" fill-opacity="0.5" letter-spacing="1">mh-aesthetics.vercel.app</text>
+    <circle cx="866" cy="21" r="4" fill="#D9A87C"/>
+
+    <!-- Website hero copy -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="40" y="96" font-size="11" fill="#D9A87C" letter-spacing="3">DALAZAK ROAD, PESHAWAR &#8226; BY APPOINTMENT</text>
+      <text x="40" y="140" font-size="30" font-weight="700" fill="#F7F2EE">Aesthetic care &amp;</text>
+      <text x="40" y="174" font-size="30" font-weight="700" fill="#F7F2EE">timeless beauty.</text>
+      <text x="40" y="206" font-size="12" fill="#fff" fill-opacity="0.5">M. Hassan Aesthetics &amp; Haya Beauty Parlour</text>
+      <text x="40" y="224" font-size="12" fill="#fff" fill-opacity="0.5">under one roof, with online appointment requests.</text>
+    </g>
+
+    <!-- Abstract appointment card -->
+    <g transform="translate(548 78)">
+      <rect width="312" height="228" rx="6" fill="#110e10" stroke="#fff" stroke-opacity="0.1"/>
+      <rect x="0" y="0" width="312" height="26" rx="6" fill="#1c171a"/>
+      <text x="14" y="17" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.45" letter-spacing="2">APPOINTMENT REQUEST / ILLUSTRATIVE</text>
+      <rect x="20" y="44" width="272" height="30" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+      <text x="32" y="63" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#fff" fill-opacity="0.55">Choose space: Clinic / Parlour</text>
+      <rect x="20" y="84" width="272" height="30" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+      <text x="32" y="103" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#fff" fill-opacity="0.55">Service &amp; preferred time</text>
+      <rect x="20" y="124" width="272" height="30" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+      <text x="32" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#fff" fill-opacity="0.55">Name &amp; WhatsApp number</text>
+      <rect x="20" y="170" width="272" height="32" rx="3" fill="#D9A87C" fill-opacity="0.22" stroke="#D9A87C" stroke-opacity="0.5"/>
+      <text x="32" y="190" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#F2D3B5" letter-spacing="1">REQUEST APPOINTMENT</text>
+      <text x="20" y="217" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.35">Requests reviewed before confirmation</text>
+    </g>
+
+    <!-- Service chips -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#E8DFD9" letter-spacing="1">
+      <g>
+        <rect x="40" y="304" width="132" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="56" y="326">LASER &amp; FACIALS</text>
+      </g>
+      <g>
+        <rect x="184" y="304" width="132" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="200" y="326">BRIDAL MAKEUP</text>
+      </g>
+      <g>
+        <rect x="328" y="304" width="152" height="36" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="344" y="326">PRICE LISTS / PDF</text>
+      </g>
+      <g>
+        <rect x="492" y="304" width="120" height="36" rx="3" fill="#D9A87C" fill-opacity="0.1" stroke="#D9A87C" stroke-opacity="0.35"/>
+        <text x="508" y="326" fill="#D9A87C">WHATSAPP</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Local presence & structure panel -->
+  <g transform="translate(1020 282)">
+    <rect width="500" height="380" rx="10" fill="url(#mhpanel)" stroke="#fff" stroke-opacity="0.14"/>
+    <text x="30" y="44" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#fff" fill-opacity="0.55" letter-spacing="3">SITE STRUCTURE &amp; LOCAL SEO</text>
+    <text x="30" y="68" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#D9A87C" letter-spacing="2">BOOKING &#8226; PRICES &#8226; GALLERY &#8226; MAP</text>
+
+    <g stroke="#D9A87C" stroke-opacity="0.3" fill="none">
+      <path d="M250 196 L130 120"/>
+      <path d="M250 196 L370 120"/>
+      <path d="M250 196 L120 286"/>
+      <path d="M250 196 L380 286"/>
+      <path d="M250 196 L250 316"/>
+    </g>
+    <g>
+      <circle cx="250" cy="196" r="46" fill="#191417" stroke="#D9A87C" stroke-opacity="0.5"/>
+      <g stroke="#D9A87C" stroke-width="2" fill="none">
+        <path d="M236 178h28a6 6 0 0 1 6 6v26l-20 12-20-12v-26a6 6 0 0 1 6-6Z"/>
+        <path d="M242 196h16M250 188v16"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#fff" fill-opacity="0.6" letter-spacing="1" text-anchor="middle">
+      <g>
+        <rect x="62" y="96" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="130" y="117">ONLINE BOOKING</text>
+      </g>
+      <g>
+        <rect x="302" y="96" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="370" y="117">PRICE CATALOGUES</text>
+      </g>
+      <g>
+        <rect x="52" y="262" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="120" y="283">PHOTO GALLERY</text>
+      </g>
+      <g>
+        <rect x="312" y="262" width="136" height="34" rx="3" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.1"/>
+        <text x="380" y="283">FAQS &amp; MAP</text>
+      </g>
+      <g>
+        <rect x="182" y="298" width="136" height="34" rx="3" fill="#D9A87C" fill-opacity="0.08" stroke="#D9A87C" stroke-opacity="0.3"/>
+        <text x="250" y="319" fill="#D9A87C">PESHAWAR LOCAL</text>
+      </g>
+    </g>
+
+    <line x1="30" y1="352" x2="470" y2="352" stroke="#fff" stroke-opacity="0.08"/>
+    <text x="30" y="368" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#fff" fill-opacity="0.3" letter-spacing="1">ILLUSTRATIVE PROJECT VISUAL &#8212; NOT A SCREENSHOT</text>
+  </g>
+
+  <!-- Bottom capability labels -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#fff" fill-opacity="0.6" letter-spacing="1">
+    <text x="80" y="726">WEBSITE DEVELOPMENT</text>
+    <text x="286" y="726">&#8226;</text>
+    <text x="312" y="726">APPOINTMENT FLOW</text>
+    <text x="486" y="726">&#8226;</text>
+    <text x="512" y="726">PRICE LISTS</text>
+    <text x="638" y="726">&#8226;</text>
+    <text x="664" y="726">WHATSAPP</text>
+    <text x="778" y="726">&#8226;</text>
+    <text x="804" y="726">LOCAL SEO</text>
+  </g>
+
+  <!-- Frame corners -->
+  <g stroke="#fff" stroke-opacity="0.3" fill="none">
+    <path d="M40 74V40h34M1560 74V40h-34M40 726v34h34M1560 726v34h-34"/>
+  </g>
+</svg>

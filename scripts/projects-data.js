@@ -75,5 +75,24 @@ export const PROJECTS = [
     image: 'assets/images/project-biozaz.svg',
     imageAlt: 'Editorial illustration representing the BIOZAZ healthcare technology website and digital search visibility.',
     caption: 'Delivered, maintained, and optimized for Biozaz Pvt. Ltd.'
+  },
+  {
+    id: 'mh-aesthetics',
+    index: '05',
+    titleLines: ['MH', 'AESTHETICS'],
+    category: 'AESTHETIC CLINIC / WEBSITE DEVELOPMENT / BOOKING',
+    context: 'M. Hassan Aesthetics & Haya Beauty Parlour / mh-aesthetics.vercel.app / delivered',
+    description: 'Designed and delivered the website for M. Hassan Aesthetics and Haya Beauty Parlour on Dalazak Road, Peshawar — two spaces under one roof with an online appointment request flow, published clinic and parlour price lists with PDF catalogues, photo gallery, FAQs, WhatsApp/phone booking, and location details.',
+    responsibilities: [
+      'Built a responsive website presenting both the aesthetic clinic and beauty parlour.',
+      'Implemented an online appointment request flow with review-before-confirmation logic.',
+      'Published structured service sections and downloadable price list catalogues.',
+      'Added photo gallery, FAQs, WhatsApp/call booking, and Google Maps location details.',
+      'Organized local content for Peshawar search visibility.'
+    ],
+    tags: ['Website Development', 'Responsive Design', 'Appointment Booking', 'Price Lists', 'WhatsApp Integration', 'Local SEO', 'Vercel'],
+    image: 'assets/images/project-mh-aesthetics.svg',
+    imageAlt: 'Editorial illustration representing the MH Aesthetics and Haya Beauty Parlour website with online booking and published price lists.',
+    caption: 'Delivered for M. Hassan Aesthetics & Haya Beauty Parlour, Peshawar.'
   }
 ];
